@@ -1,0 +1,1 @@
+![Amharic NLP resources](https://github.com/uhh-lt/amharicmodels/blob/master/logo.png)
