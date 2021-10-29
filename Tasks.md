@@ -1,4 +1,4 @@
-# [Tasks]
+# Tasks
 
 ## Sentiment
 ## POS Tagging
