@@ -6,6 +6,6 @@ We introduce different **semantic models for Amharic**, a morphologically comple
 
 ***
 
-Moreover, we employ these models for different NLP tasks and study their impact. We find that newly-trained models perform better than pre-trained multilingual models. Furthermore, models based on contextual embeddings from FLAIR and RoBERTa perform better than word2Vec models for the NER and POS tagging tasks. DT-based network embeddings are suitable for the sentiment classification task. 
+Moreover, we employ these models for **different NLP tasks** and study their impact. We find that **newly-trained models** perform better than pre-trained multilingual models. Furthermore, models based on **contextual embeddings** from **FLAIR** and **RoBERTa** perform better than word2Vec models for the NER and POS tagging tasks. DT-based network embeddings are suitable for the sentiment classification task. 
 ***
-We publicly release all the semantic models, machine learning components, and several benchmark datasets such as NER, POS tagging, sentiment classification, as well as Amharic versions of WordSim353 and SimLex999. 
+We publicly release all the semantic models, machine learning components, and several **benchmark datasets such as NER, POS tagging, sentiment classification**, as well as Amharic versions of **WordSim353** and **SimLex999**. 
