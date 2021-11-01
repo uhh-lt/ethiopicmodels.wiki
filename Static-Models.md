@@ -20,3 +20,17 @@ You should get results as follows
 
 
 ### FastText
+
+The Amharic fastText model is available [here](http://ltdata1.informatik.uni-hamburg.de/amharic/models/fasttext/amharic-fasttext-300D.gz)
+
+To use the model, first download the model 
+
+``wget http://ltdata1.informatik.uni-hamburg.de/amharic/models/fasttext/amharic-fasttext-300D.gz `` 
+
+Or use any other tool. Once the `amharic-fasttext-300D.gz` model is downloaded, run the following code
+
+```
+import gensim
+model = gensim.models.KeyedVectors.load_word2vec_format('PATH_TO/amharic-fasttext-300D.gz', binary=False) 
+model.most_similar('በሬ')
+```
