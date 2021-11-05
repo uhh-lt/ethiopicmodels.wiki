@@ -13,6 +13,6 @@ The POS tagged benchmark dataset is prepared from the work of  Gashaw and Shashi
 
 | Type | number of sentences|
 |---|---|
-[Training set]() | 29521|
-[Development set]() | 1678|
-[Test set]() | 1687 |
+[Training set](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/train_set.tsv) | 29521|
+[Development set](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/dev_set.tsv) | 1678|
+[Test set](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/test_set.tsv) | 1687 |
