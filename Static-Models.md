@@ -1,5 +1,6 @@
-## Static semantic models
-### Word2Vec
+# Static semantic models
+In this section, we will present the different static semantic models or word embedding representations we have built for Amharic
+# Word2Vec
 The Amharic word2Vec model is available [here](http://ltdata1.informatik.uni-hamburg.de/amharic/models/word2vec/amharic-word2vec-300D.gz)
 
 To use the model, first download the model 
@@ -19,7 +20,7 @@ You should get results as follows
 ![Amharic word2Vec](https://github.com/uhh-lt/amharicmodels/blob/master/images/word2vec.png)
 
 
-### FastText
+# FastText
 
 The Amharic fastText model is available [here](http://ltdata1.informatik.uni-hamburg.de/amharic/models/fasttext/amharic-fasttext-300D.gz)
 
