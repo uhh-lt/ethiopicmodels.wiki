@@ -4,6 +4,7 @@ On this page, we will list and discuss the different datasets and corpora used t
 ***
 
 # Corpus
+Details about the corpus that is used to build the different semantic models are available [here](https://github.com/uhh-lt/amharicmodels/tree/master/corpus). You can download the corpus from the [Mendeley Dataset Repository](https://data.mendeley.com/datasets/dtywyf3sth/1)
 
 ***
 
