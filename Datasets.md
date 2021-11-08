@@ -29,3 +29,12 @@ The POS tagged benchmark dataset is prepared from the work of  Gashaw and Shashi
 [Training set](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/train_set.tsv) | 29521|
 [Development set](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/dev_set.tsv) | 1678|
 [Test set](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/test_set.tsv) | 1687 |
+
+
+***
+## Amharic Sentiment classification
+![](https://raw.githubusercontent.com/uhh-lt/ASAB/main/sentiment_XC5_icon.ico)
+[ASAB](https://github.com/uhh-lt/ASAB): is the first of its kind to conduct surveys based on a specific reward scheme, which is mobile card vouchers.
+The datases, codes, and annotation tools for Amharic sentiment analysis are described in [this GitHub Page](https://github.com/uhh-lt/ASAB)
+
+You can read our paper entitled [Exploring Amharic Sentiment Analysis from Social Media Texts: Building Annotation Tools and Classification Models](https://aclanthology.org/2020.coling-main.91/) for more details.
