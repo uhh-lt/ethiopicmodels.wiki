@@ -23,7 +23,7 @@ from flair.models import SequenceTagger
 # load the model you trained
 model = SequenceTagger.load(am_ner_model)
 # or if you manually download the final-model.pt file do it as follows, make sure to put the correct path
-# model = SequenceTagger.load(am_ner_model)
+# model = SequenceTagger.load('final-model.pt')
 
 
 # create example sentence
