@@ -3,7 +3,8 @@ Below we describe the different tasks and classification models we have build us
 
 ***
 
-## Sentiment
+## Sentiment Analysis
+
 The classification model based on the FLAIR contextual embeddings is released at the LT group data and model repository.
 
 You can download the model from [here](http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/sent/final-model.pt)
