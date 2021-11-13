@@ -1,3 +1,8 @@
+<style>
+H1{color:Blue !important;}
+H2{color:DarkOrange !important;}
+p{color:Black !important;}
+</style>
 # Tasks
 Below we describe the different tasks and classification models we have build using the different semantic models
 
