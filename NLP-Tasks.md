@@ -1,4 +1,7 @@
 # Tasks
+Below we describe the different tasks and classification models we have build using the different semantic models
+
+***
 
 ## Sentiment
 The classification model based on the FLAIR contextual embeddings is released at the LT group data and model repository.
@@ -7,8 +10,11 @@ You can download the model from [here](http://ltdata1.informatik.uni-hamburg.de/
 
 Or, use the following python code to download the model. Make sure to install the required `flair` and `wget` modules.
 
-* `pip install wget`
-* `pip install flair`
+ ```
+pip install wget
+pip install flair
+
+```
 
 Then load the model and use it as follows
 ```
@@ -26,9 +32,44 @@ print(sentence.labels)
 ```
 
 You should see the following output
+
 ![](https://github.com/uhh-lt/amharicmodels/blob/master/images/am-sent-example.png)
 
+***
+
 ## POS Tagging
+The POS model trained with the FLAIR embedding is better compared to others. See the results from our [paper](https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2021-belayetal-ict4da-amharicnorm.pdf).
+
+To use the POS dataset for your text, make sure to properly tokenize the Amharic text. Use our segmeter from [here](https://pypi.org/project/amseg/). 
+
+Once you have the sentence properly tokenized, you can first load the POS model from [here](http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/pos/final-model.pt). Or use the following python script
+
+```
+import wget
+
+am_pos_model = wget.download("http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/pos/final-model.pt")
+```
+
+Once the model is loaded, you can use it to your `properly` tokenized sentence as follows
+
+```
+from flair.models import SequenceTagger
+classifier = SequenceTagger.load(am_pos_model)
+
+# create example sentence
+sentence = Sentence('አበበ ብዙ በሶ በላ ።')
+# predict class and print
+classifier.predict(sentence)
+
+print(sentence.to_tagged_string())
+
+```
+
+You should see the following result
+
+![](https://github.com/uhh-lt/amharicmodels/blob/master/images/am-pos-example.png)
+***
+
 ## NER
 We have published the best model, which was based on FLAIR embedding to the LT group data repository.
 To use the Amharic named entity recognizer, run the following script
