@@ -107,5 +107,5 @@ print(sentence.to_tagged_string())
 You should see the following output, detecting the person's name correctly.
 ![](https://github.com/uhh-lt/amharicmodels/blob/master/images/am-ner-example.png)
 
-## Similarit 
+## Similarity 
 ## Hate Speech
