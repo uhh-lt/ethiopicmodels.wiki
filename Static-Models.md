@@ -20,7 +20,7 @@ You should get results as follows
 ![Amharic word2Vec](https://github.com/uhh-lt/amharicmodels/blob/master/images/word2vec.png)
 
 
-# FastText
+# fastText
 
 The Amharic fastText model is available [here](http://ltdata1.informatik.uni-hamburg.de/amharic/models/fasttext/amharic-fasttext-300D.gz)
 
