@@ -23,7 +23,7 @@ The dataset can be downloaded from [here](https://github.com/uhh-lt/amharicmodel
 ***
 
 ## POS tagging
-The POS tagged benchmark dataset is prepared from the work of  Gashaw and Shashirekha 2018. Below are the different training, development, and test set splits
+The POS tagged benchmark dataset is prepared from the work of  Gashaw and Shashirekha (2018). Below are the different training, development, and test set splits
 
 | Type | number of sentences|
 |---|---|
