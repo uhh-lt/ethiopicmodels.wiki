@@ -20,15 +20,16 @@ pip install flair
 Then load the model and use it as follows
 ```
 import wget
-
+import 
 am_sent_model = wget.download("http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/sent/final-model.pt")
 
 # create example sentence
 sentence = Sentence('ስንት ምስኪን ነበር ያኔ:: አንዱ ሲኒየር ነን ካፌ ላድርጋችሁ ብሎን ስንት ምግብ አዘን አብሮ የበላውን ክፈሉ ብሎን ጠፍቷል')
 
 # predict class and print
+from flair.models import TextClassifier
+classifier = TextClassifier.load(am_sent_model)
 classifier.predict(sentence)
-
 print(sentence.labels)
 ```
 
