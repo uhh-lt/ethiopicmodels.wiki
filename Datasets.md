@@ -39,3 +39,14 @@ The POS tagged benchmark dataset is prepared from the work of  Gashaw and Shashi
 The datasets, codes, and annotation tools for Amharic sentiment analysis are described in [this GitHub Page](https://github.com/uhh-lt/ASAB)
 
 You can read our paper entitled [Exploring Amharic Sentiment Analysis from Social Media Texts: Building Annotation Tools and Classification Models](https://aclanthology.org/2020.coling-main.91/) for more details.
+
+***
+## Amharic Question Answering
+We presented the first data on the Amharic question classification task. The data is collected from [@AskAnythingEthiopia](https://t.me/askAnythingEthiopia) Telegram public channel. Below are the different types of Amharic question classification datasets, Amharic and Amharic that are transliterated from English scripts.
+
+| Question Type | Number of Questions|
+|---|---|
+[Amharic](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/Amharic.csv) |7,967|
+[Translitrated](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/translitrated.csv) | 24,446|
+
+
