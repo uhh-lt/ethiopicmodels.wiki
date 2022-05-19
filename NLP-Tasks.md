@@ -107,6 +107,44 @@ print(sentence.to_tagged_string())
 ```
 You should see the following output, detecting the person's name correctly.
 ![](https://github.com/uhh-lt/amharicmodels/blob/master/images/am-ner-example.png)
+***
+
+## Question Classification
+The Amharic question classification model based on the FLAIR, AmRoBERTa, and XLMR contextual embeddings is released at the LT group data and model repository.
+The QA model trained with the AmRoBERTa embedding is better compared to others. See the results from our [paper](https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2022-amhraicquestion.pdf).
+
+You can download the model from [here](http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/qa/final-model.pt)
+***
+
+
+## Transliteration to Amharic Fidel
+Transliteration is a process of converting ASCII represented Amharic texts back to the canonical Amharic letter representations (which
+are known as Ethiopic or Fidäl scripts). 
+
+For example, 
+```
+zare sint ken new?
+
+#can be transliterated to its Ethiopic representation as 
+
+ዛሬ ስንት ቀን ነው?
+````
+To transliterate Latic script to Amharic Fidel, Use our translitrator from [here](https://pypi.org/project/amseg/).  
+or 
+The following code show cases how to transliterate a given Latin script text to Amharic Fidel script text.
+
+```
+pip install amseg
+
+from amseg.amharicTranslitrator import AmharicTranslitrator as  transliterator
+transliterated = transliterator.transliterate('misa belah')
+
+# You should see the following output
+
+ transliterated = ‘ሚሳ በላህ’
+```
+
+***
 
 ## Similarity 
 ## Hate Speech
