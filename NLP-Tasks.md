@@ -113,7 +113,7 @@ You should see the following output, detecting the person's name correctly.
 The Amharic question classification model based on the FLAIR, AmRoBERTa, and XLMR contextual embeddings is released at the LT group data and model repository.
 The QA model trained with the AmRoBERTa embedding is better compared to others. See the results from our [paper](https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2022-amhraicquestion.pdf).
 
-You can download the model from [here](http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/qa/final-model.pt)
+You can download the model from [here](http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/qa/final-qc-model.pt)
 ***
 
 
