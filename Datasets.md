@@ -41,12 +41,15 @@ The datasets, codes, and annotation tools for Amharic sentiment analysis are des
 You can read our paper entitled [Exploring Amharic Sentiment Analysis from Social Media Texts: Building Annotation Tools and Classification Models](https://aclanthology.org/2020.coling-main.91/) for more details.
 
 ***
-## Amharic Question Answering
-We presented the first data on the Amharic question classification task. The data is collected from [@AskAnythingEthiopia](https://t.me/askAnythingEthiopia) Telegram public channel. Below are the different types of Amharic question classification datasets, Amharic and Amharic that are transliterated from English scripts.
+## Amharic Question Classification
+We presented the first data on the Amharic question classification task. The data is collected from [@AskAnythingEthiopia](https://t.me/askAnythingEthiopia) Telegram public channel. Below are the different types of Amharic question classification datasets, Amharic and Amharic that are transliterated from English scripts. 
+
+Both Amharic and the transliterated dataset are split into train and test. 
+Also this [here](https://github.com/uhh-lt/amharicmodels/blob/master/data/QA/Translitrated/MixedQAclassification.tsv) file contains both the Latin script and the transliterated. If you want to reproduce our results, use the split transliterated train and test.
 
 | Question Type | Number of Questions|
 |---|---|
-[Amharic](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/Amharic.csv) |7,967|
-[Translitrated](https://github.com/uhh-lt/amharicmodels/blob/master/data/POS/translitrated.csv) | 24,446|
+[Amharic](https://github.com/uhh-lt/amharicmodels/tree/master/data/QA/Amharic) |7,967|
+[Translitrated](https://github.com/uhh-lt/amharicmodels/tree/master/data/QA/Translitrated) | 23,541|
 
 
