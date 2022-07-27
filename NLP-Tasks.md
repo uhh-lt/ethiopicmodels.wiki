@@ -20,7 +20,8 @@ pip install flair
 Then load the model and use it as follows
 ```
 import wget
-import 
+import flair
+from flair.data import Sentence
 am_sent_model = wget.download("http://ltdata1.informatik.uni-hamburg.de/amharic/taskmodels/sent/final-model.pt")
 
 # create example sentence
@@ -56,6 +57,7 @@ Once the model is loaded, you can use it to your `properly` tokenized sentence a
 
 ```
 from flair.models import SequenceTagger
+from flair.data import Sentence
 classifier = SequenceTagger.load(am_pos_model)
 
 # create example sentence
@@ -89,6 +91,7 @@ To use the Amharic named entity recognizer, run the following script
 ```
 from flair.data import Sentence
 from flair.models import SequenceTagger
+
 
 # load the model you trained
 model = SequenceTagger.load(am_ner_model)
