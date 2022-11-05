@@ -52,4 +52,8 @@ Also this [here](https://github.com/uhh-lt/amharicmodels/blob/master/data/QA/Tra
 [Amharic](https://github.com/uhh-lt/amharicmodels/tree/master/data/QA/Amharic) |7,967|
 [Translitrated](https://github.com/uhh-lt/amharicmodels/tree/master/data/QA/Translitrated) | 23,541|
 
+***
+## Amharic⇔English Machine Translation
+This MT data is the first of large scale MT data.
 
+You can read our paper entitled [The Effect of Normalization for Bi-directional Amharic-English Neural Machine Translation](https://arxiv.org/abs/2210.15224) for more details.
